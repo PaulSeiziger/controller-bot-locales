@@ -887,3 +887,14 @@ video_note:
   received: "Video not qabul qilindi ✓ Veb-ilovaga qayting."
   wrong: "Bu video not emas. Aylana video yuboring yoki /cancel bilan bekor qiling"
   expired: "Sessiya muddati tugagan. Veb-ilovada yangi sessiya yarating."
+
+balance:
+  account_unknown: "foydalanuvchi"
+  grant_created: "${name} sizga o‘z balansiga kirish huquqini berdi."
+  grant_revoked: "${name} sizning balansga kirish huquqingizni bekor qildi."
+  adjustment: "Balans tuzatildi: ${changes}."
+  adjustment_comment: "Izoh: ${comment}"
+  delta_available: "mavjud mablag‘lar ${amount}"
+  delta_reserved_deals: "bitimlar zaxirasi ${amount}"
+  delta_reserved_withdrawal: "yechib olish zaxirasi ${amount}"
+  delta_cooling: "sovutishda ${amount}"

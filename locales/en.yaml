@@ -938,3 +938,14 @@ video_note:
   received: "Video note received ✓ Return to the Web App."
   wrong: "That is not a video note. Send a round video message, or cancel with /cancel"
   expired: "The session has expired. Start a new one in the Web App."
+
+balance:
+  account_unknown: "user"
+  grant_created: "${name} has granted you access to their balance."
+  grant_revoked: "${name} has revoked your access to their balance."
+  adjustment: "Balance adjustment: ${changes}."
+  adjustment_comment: "Comment: ${comment}"
+  delta_available: "available funds ${amount}"
+  delta_reserved_deals: "deal reserve ${amount}"
+  delta_reserved_withdrawal: "withdrawal reserve ${amount}"
+  delta_cooling: "cooling ${amount}"

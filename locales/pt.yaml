@@ -672,3 +672,14 @@ video_note:
   received: "Vídeo circular recebido ✓ Volte à Web App."
   wrong: "Isso não é um vídeo circular. Envie um vídeo circular ou cancele com /cancel"
   expired: "A sessão expirou. Crie uma nova na Web App."
+
+balance:
+  account_unknown: "usuário"
+  grant_created: "${name} deu a você acesso ao próprio saldo."
+  grant_revoked: "${name} revogou seu acesso ao próprio saldo."
+  adjustment: "Ajuste de saldo: ${changes}."
+  adjustment_comment: "Comentário: ${comment}"
+  delta_available: "fundos disponíveis ${amount}"
+  delta_reserved_deals: "reserva de operações ${amount}"
+  delta_reserved_withdrawal: "reserva de saque ${amount}"
+  delta_cooling: "em resfriamento ${amount}"

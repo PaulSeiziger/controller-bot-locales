@@ -888,3 +888,14 @@ video_note:
   received: "वीडियो नोट मिल गया ✓ वेब ऐप पर लौटें।"
   wrong: "यह वीडियो नोट नहीं है। गोल वीडियो संदेश भेजें या /cancel से रद्द करें"
   expired: "सत्र की समय-सीमा समाप्त हो गई। वेब ऐप में नया सत्र बनाएँ।"
+
+balance:
+  account_unknown: "उपयोगकर्ता"
+  grant_created: "${name} ने आपको अपने बैलेंस तक पहुँच दी है।"
+  grant_revoked: "${name} ने आपकी बैलेंस पहुँच रद्द कर दी है।"
+  adjustment: "बैलेंस समायोजन: ${changes}."
+  adjustment_comment: "टिप्पणी: ${comment}"
+  delta_available: "उपलब्ध धनराशि ${amount}"
+  delta_reserved_deals: "सौदा आरक्षित ${amount}"
+  delta_reserved_withdrawal: "निकासी आरक्षित ${amount}"
+  delta_cooling: "कूलिंग में ${amount}"

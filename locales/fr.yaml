@@ -643,3 +643,14 @@ video_note:
   received: "Note vidéo reçue ✓ Revenez à la Web App."
   wrong: "Ce n’est pas une note vidéo. Envoyez une vidéo ronde ou annulez avec /cancel"
   expired: "La session a expiré. Créez-en une nouvelle dans la Web App."
+
+balance:
+  account_unknown: "utilisateur"
+  grant_created: "${name} vous a donné accès à son solde."
+  grant_revoked: "${name} a révoqué votre accès à son solde."
+  adjustment: "Ajustement du solde : ${changes}."
+  adjustment_comment: "Commentaire : ${comment}"
+  delta_available: "fonds disponibles ${amount}"
+  delta_reserved_deals: "réserve des transactions ${amount}"
+  delta_reserved_withdrawal: "réserve de retrait ${amount}"
+  delta_cooling: "en refroidissement ${amount}"

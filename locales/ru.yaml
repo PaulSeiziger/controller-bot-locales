@@ -958,3 +958,14 @@ video_note:
   received: "Кружок получен ✓ Вернитесь в веб-приложение."
   wrong: "Это не кружок. Отправьте круглое видеосообщение или отмените — /cancel"
   expired: "Сессия устарела. Создайте новую в веб-приложении."
+
+balance:
+  account_unknown: "пользователь"
+  grant_created: "${name} открыл вам доступ к своему балансу."
+  grant_revoked: "${name} закрыл вам доступ к своему балансу."
+  adjustment: "Корректировка баланса: ${changes}."
+  adjustment_comment: "Комментарий: ${comment}"
+  delta_available: "доступные средства ${amount}"
+  delta_reserved_deals: "резерв сделок ${amount}"
+  delta_reserved_withdrawal: "резерв на вывод ${amount}"
+  delta_cooling: "на охлаждении ${amount}"

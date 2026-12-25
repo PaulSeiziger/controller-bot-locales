@@ -625,3 +625,14 @@ video_note:
   received: "Video not alındı ✓ Web App’e dönün."
   wrong: "Bu bir video not değil. Yuvarlak video gönderin veya /cancel ile iptal edin"
   expired: "Oturumun süresi doldu. Web App’te yeni bir oturum başlatın."
+
+balance:
+  account_unknown: "kullanıcı"
+  grant_created: "${name} size kendi bakiyesine erişim izni verdi."
+  grant_revoked: "${name} bakiyenize erişim izninizi iptal etti."
+  adjustment: "Bakiye düzeltmesi: ${changes}."
+  adjustment_comment: "Yorum: ${comment}"
+  delta_available: "kullanılabilir bakiye ${amount}"
+  delta_reserved_deals: "işlem rezervi ${amount}"
+  delta_reserved_withdrawal: "çekim rezervi ${amount}"
+  delta_cooling: "soğutmada ${amount}"

@@ -644,3 +644,14 @@ video_note:
   received: "یادداشت ویدیویی دریافت شد ✓ به وب‌اپ برگردید."
   wrong: "این یادداشت ویدیویی نیست. ویدیوی دایره‌ای بفرستید یا با /cancel لغو کنید"
   expired: "نشست منقضی شده است. در وب‌اپ نشست جدید بسازید."
+
+balance:
+  account_unknown: "کاربر"
+  grant_created: "${name} دسترسی شما به موجودی خود را باز کرد."
+  grant_revoked: "${name} دسترسی شما به موجودی خود را لغو کرد."
+  adjustment: "اصلاح موجودی: ${changes}."
+  adjustment_comment: "توضیح: ${comment}"
+  delta_available: "موجودی در دسترس ${amount}"
+  delta_reserved_deals: "رزرو معاملات ${amount}"
+  delta_reserved_withdrawal: "رزرو برداشت ${amount}"
+  delta_cooling: "در حال خنک‌سازی ${amount}"

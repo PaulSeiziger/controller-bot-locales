@@ -700,3 +700,14 @@ video_note:
   received: "已收到圆形视频 ✓ 请返回 Web App。"
   wrong: "这不是圆形视频。请发送圆形视频消息，或发送 /cancel 取消"
   expired: "会话已过期。请在 Web App 中重新创建。"
+
+balance:
+  account_unknown: "用户"
+  grant_created: "${name} 已向您开放其余额的访问权限。"
+  grant_revoked: "${name} 已撤销您对其余额的访问权限。"
+  adjustment: "余额调整：${changes}。"
+  adjustment_comment: "备注：${comment}"
+  delta_available: "可用资金 ${amount}"
+  delta_reserved_deals: "交易预留 ${amount}"
+  delta_reserved_withdrawal: "提现预留 ${amount}"
+  delta_cooling: "冷却中 ${amount}"

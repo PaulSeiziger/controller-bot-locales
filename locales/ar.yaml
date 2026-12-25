@@ -667,3 +667,14 @@ video_note:
   received: "تم استلام ملاحظة الفيديو ✓ عُد إلى تطبيق الويب."
   wrong: "هذه ليست ملاحظة فيديو. أرسل فيديو دائريًا أو ألغِ بـ /cancel"
   expired: "انتهت صلاحية الجلسة. أنشئ جلسة جديدة في تطبيق الويب."
+
+balance:
+  account_unknown: "مستخدم"
+  grant_created: "منحك ${name} صلاحية الوصول إلى رصيده."
+  grant_revoked: "ألغى ${name} صلاحية وصولك إلى رصيده."
+  adjustment: "تعديل الرصيد: ${changes}."
+  adjustment_comment: "تعليق: ${comment}"
+  delta_available: "الأموال المتاحة ${amount}"
+  delta_reserved_deals: "احتياطي الصفقات ${amount}"
+  delta_reserved_withdrawal: "احتياطي السحب ${amount}"
+  delta_cooling: "قيد التبريد ${amount}"

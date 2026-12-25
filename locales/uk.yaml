@@ -640,3 +640,14 @@ video_note:
   received: "Відеокружок отримано ✓ Поверніться у вебзастосунок."
   wrong: "Це не відеокружок. Надішліть кругле відеоповідомлення або скасуйте — /cancel"
   expired: "Сесія прострочена. Створіть нову у вебзастосунку."
+
+balance:
+  account_unknown: "користувач"
+  grant_created: "${name} надав вам доступ до свого балансу."
+  grant_revoked: "${name} закрив вам доступ до свого балансу."
+  adjustment: "Коригування балансу: ${changes}."
+  adjustment_comment: "Коментар: ${comment}"
+  delta_available: "доступні кошти ${amount}"
+  delta_reserved_deals: "резерв угод ${amount}"
+  delta_reserved_withdrawal: "резерв на виведення ${amount}"
+  delta_cooling: "на охолодженні ${amount}"
