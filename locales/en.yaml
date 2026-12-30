@@ -949,3 +949,22 @@ balance:
   delta_reserved_deals: "deal reserve ${amount}"
   delta_reserved_withdrawal: "withdrawal reserve ${amount}"
   delta_cooling: "cooling ${amount}"
+
+ads:
+  button_offers_off: "Turn off ad offers"
+  offers_off_done: "Offer delivery disabled."
+  offer_proposed: "New ad offer for your channel ${cid}: plan ${plan} impressions, price ${price}. Decide in the cabinet or Mini App."
+  offer_digest: "${count} new offers for your channels:\n${offers}"
+  offer_accepted: "Offer accepted: channel ${channel_id}, plan ${plan} impressions."
+  offer_revoked: "Offer withdrawn: ${reason}."
+  offer_recalculated: "Offer updated: ${reason}."
+  deal_reserved: "Deal reserved: channel ${channel_id}, plan ${plan} impressions."
+  deal_settled: "Deal settled: counted ${counted} impressions, paid ${paid} (channel ${cid})."
+  channel_suspended: "Channel ${cid} suspended until ${until}."
+  channel_restored: "Channel ${cid} restored."
+  violation_confirmed: "Violation confirmed on channel ${cid}: ${reason}."
+  publication_failed: "Ad publication failed on channel ${cid}."
+  rights_lost: "Bot lost admin rights in channel ${cid}; measurements paused."
+  rights_restored: "Bot rights restored in channel ${cid}."
+  errors:
+    forbidden: "You don't manage this channel."

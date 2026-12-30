@@ -969,3 +969,22 @@ balance:
   delta_reserved_deals: "резерв сделок ${amount}"
   delta_reserved_withdrawal: "резерв на вывод ${amount}"
   delta_cooling: "на охлаждении ${amount}"
+
+ads:
+  button_offers_off: "Выключить предложения"
+  offers_off_done: "Получение предложений выключено."
+  offer_proposed: "Новое предложение для вашего канала ${cid}: план ${plan} показов, цена ${price}. Решение — в кабинете или Mini App."
+  offer_digest: "${count} новых предложений для ваших каналов:\n${offers}"
+  offer_accepted: "Предложение принято: канал ${channel_id}, план ${plan} показов."
+  offer_revoked: "Предложение отозвано: ${reason}."
+  offer_recalculated: "Предложение пересчитано: ${reason}."
+  deal_reserved: "Сделка зарезервирована: канал ${channel_id}, план ${plan} показов."
+  deal_settled: "Сделка рассчитана: зачтено ${counted} показов, оплачено ${paid} (канал ${cid})."
+  channel_suspended: "Канал ${cid} приостановлен до ${until}."
+  channel_restored: "Канал ${cid} восстановлен."
+  violation_confirmed: "Подтверждено нарушение в канале ${cid}: ${reason}."
+  publication_failed: "Сбой публикации рекламы в канале ${cid}."
+  rights_lost: "Бот потерял права админа в канале ${cid}; замеры приостановлены."
+  rights_restored: "Права бота в канале ${cid} восстановлены."
+  errors:
+    forbidden: "Вы не управляете этим каналом."
