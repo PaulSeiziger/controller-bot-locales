@@ -711,3 +711,22 @@ balance:
   delta_reserved_deals: "交易预留 ${amount}"
   delta_reserved_withdrawal: "提现预留 ${amount}"
   delta_cooling: "冷却中 ${amount}"
+
+ads:
+  button_offers_off: "关闭广告报价"
+  offers_off_done: "已停止接收报价。"
+  offer_proposed: "您的频道 ${cid} 收到新的广告报价：计划 ${plan} 次展示，价格 ${price}。请在管理后台或 Mini App 中决定。"
+  offer_digest: "您的频道有 ${count} 条新报价：\n${offers}"
+  offer_accepted: "报价已接受：频道 ${channel_id}，计划 ${plan} 次展示。"
+  offer_revoked: "报价已撤回：${reason}。"
+  offer_recalculated: "报价已更新：${reason}。"
+  deal_reserved: "交易已预留：频道 ${channel_id}，计划 ${plan} 次展示。"
+  deal_settled: "交易已结算：计入 ${counted} 次展示，已支付 ${paid}（频道 ${cid}）。"
+  channel_suspended: "频道 ${cid} 已暂停，直至 ${until}。"
+  channel_restored: "频道 ${cid} 已恢复。"
+  violation_confirmed: "频道 ${cid} 确认违规：${reason}。"
+  publication_failed: "频道 ${cid} 的广告发布失败。"
+  rights_lost: "机器人在频道 ${cid} 失去管理员权限；统计已暂停。"
+  rights_restored: "机器人在频道 ${cid} 的权限已恢复。"
+  errors:
+    forbidden: "您没有管理此频道的权限。"

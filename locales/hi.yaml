@@ -899,3 +899,22 @@ balance:
   delta_reserved_deals: "सौदा आरक्षित ${amount}"
   delta_reserved_withdrawal: "निकासी आरक्षित ${amount}"
   delta_cooling: "कूलिंग में ${amount}"
+
+ads:
+  button_offers_off: "विज्ञापन ऑफ़र बंद करें"
+  offers_off_done: "ऑफ़र मिलना बंद कर दिया गया है।"
+  offer_proposed: "आपके चैनल ${cid} के लिए नया विज्ञापन ऑफ़र: ${plan} इंप्रेशन की योजना, कीमत ${price}। डैशबोर्ड या Mini App में निर्णय लें।"
+  offer_digest: "आपके चैनलों के लिए ${count} नए ऑफ़र:\n${offers}"
+  offer_accepted: "ऑफ़र स्वीकार किया गया: चैनल ${channel_id}, ${plan} इंप्रेशन की योजना।"
+  offer_revoked: "ऑफ़र वापस लिया गया: ${reason}।"
+  offer_recalculated: "ऑफ़र अपडेट किया गया: ${reason}।"
+  deal_reserved: "डील आरक्षित की गई: चैनल ${channel_id}, ${plan} इंप्रेशन की योजना।"
+  deal_settled: "डील का निपटान हुआ: ${counted} इंप्रेशन गिने गए, ${paid} भुगतान किया गया (चैनल ${cid})।"
+  channel_suspended: "चैनल ${cid} ${until} तक निलंबित।"
+  channel_restored: "चैनल ${cid} बहाल किया गया।"
+  violation_confirmed: "चैनल ${cid} पर उल्लंघन की पुष्टि हुई: ${reason}।"
+  publication_failed: "चैनल ${cid} पर विज्ञापन प्रकाशन विफल।"
+  rights_lost: "बॉट ने चैनल ${cid} में एडमिन अधिकार खो दिए; मापन रोक दिया गया।"
+  rights_restored: "चैनल ${cid} में बॉट के अधिकार बहाल किए गए।"
+  errors:
+    forbidden: "आप इस चैनल को प्रबंधित नहीं करते हैं।"

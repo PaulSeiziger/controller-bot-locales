@@ -636,3 +636,22 @@ balance:
   delta_reserved_deals: "işlem rezervi ${amount}"
   delta_reserved_withdrawal: "çekim rezervi ${amount}"
   delta_cooling: "soğutmada ${amount}"
+
+ads:
+  button_offers_off: "Reklam tekliflerini kapat"
+  offers_off_done: "Teklif alma kapatıldı."
+  offer_proposed: "Kanalınız ${cid} için yeni reklam teklifi: ${plan} gösterim planı, fiyat ${price}. Panelde veya Mini App’te karar verin."
+  offer_digest: "Kanallarınız için ${count} yeni teklif:\n${offers}"
+  offer_accepted: "Teklif kabul edildi: kanal ${channel_id}, ${plan} gösterim planı."
+  offer_revoked: "Teklif geri çekildi: ${reason}."
+  offer_recalculated: "Teklif güncellendi: ${reason}."
+  deal_reserved: "Anlaşma rezerve edildi: kanal ${channel_id}, ${plan} gösterim planı."
+  deal_settled: "Anlaşma tamamlandı: ${counted} gösterim sayıldı, ${paid} ödendi (kanal ${cid})."
+  channel_suspended: "Kanal ${cid} ${until} tarihine kadar askıya alındı."
+  channel_restored: "Kanal ${cid} yeniden etkinleştirildi."
+  violation_confirmed: "Kanal ${cid} için ihlal doğrulandı: ${reason}."
+  publication_failed: "Kanal ${cid} için reklam yayınlama başarısız oldu."
+  rights_lost: "Bot, kanal ${cid} yönetici haklarını kaybetti; ölçümler duraklatıldı."
+  rights_restored: "Botun kanal ${cid} hakları yeniden verildi."
+  errors:
+    forbidden: "Bu kanalı yönetmiyorsunuz."

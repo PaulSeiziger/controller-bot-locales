@@ -898,3 +898,22 @@ balance:
   delta_reserved_deals: "bitimlar zaxirasi ${amount}"
   delta_reserved_withdrawal: "yechib olish zaxirasi ${amount}"
   delta_cooling: "sovutishda ${amount}"
+
+ads:
+  button_offers_off: "Reklama takliflarini o‘chirish"
+  offers_off_done: "Takliflarni qabul qilish o‘chirildi."
+  offer_proposed: "Kanalingiz ${cid} uchun yangi reklama taklifi: ${plan} ko‘rsatish rejasi, narx ${price}. Qarorni boshqaruv panelida yoki Mini App’da qabul qiling."
+  offer_digest: "Kanallaringiz uchun ${count} ta yangi taklif:\n${offers}"
+  offer_accepted: "Taklif qabul qilindi: kanal ${channel_id}, ${plan} ko‘rsatish rejasi."
+  offer_revoked: "Taklif qaytarib olindi: ${reason}."
+  offer_recalculated: "Taklif yangilandi: ${reason}."
+  deal_reserved: "Bitim band qilindi: kanal ${channel_id}, ${plan} ko‘rsatish rejasi."
+  deal_settled: "Bitim hisob-kitob qilindi: ${counted} ko‘rsatish hisobga olindi, ${paid} to‘landi (kanal ${cid})."
+  channel_suspended: "Kanal ${cid} ${until} gacha to‘xtatib turildi."
+  channel_restored: "Kanal ${cid} tiklandi."
+  violation_confirmed: "Kanal ${cid} da qoidabuzarlik tasdiqlandi: ${reason}."
+  publication_failed: "Kanal ${cid} da reklama joylash muvaffaqiyatsiz bo‘ldi."
+  rights_lost: "Bot kanal ${cid} da admin huquqlarini yo‘qotdi; o‘lchovlar to‘xtatildi."
+  rights_restored: "Botning kanal ${cid} dagi huquqlari tiklandi."
+  errors:
+    forbidden: "Siz bu kanalni boshqarmaysiz."

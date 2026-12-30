@@ -678,3 +678,22 @@ balance:
   delta_reserved_deals: "احتياطي الصفقات ${amount}"
   delta_reserved_withdrawal: "احتياطي السحب ${amount}"
   delta_cooling: "قيد التبريد ${amount}"
+
+ads:
+  button_offers_off: "إيقاف العروض الإعلانية"
+  offers_off_done: "تم إيقاف استقبال العروض."
+  offer_proposed: "عرض إعلاني جديد لقناتك ${cid}: خطة ${plan} ظهور، السعر ${price}. اتخذ القرار في لوحة التحكم أو Mini App."
+  offer_digest: "${count} عروض جديدة لقنواتك:\n${offers}"
+  offer_accepted: "تم قبول العرض: القناة ${channel_id}، خطة ${plan} ظهور."
+  offer_revoked: "تم سحب العرض: ${reason}."
+  offer_recalculated: "تم تحديث العرض: ${reason}."
+  deal_reserved: "تم حجز الصفقة: القناة ${channel_id}، خطة ${plan} ظهور."
+  deal_settled: "تمت تسوية الصفقة: احتُسب ${counted} ظهور، ودُفع ${paid} (القناة ${cid})."
+  channel_suspended: "تم تعليق القناة ${cid} حتى ${until}."
+  channel_restored: "تمت استعادة القناة ${cid}."
+  violation_confirmed: "تم تأكيد مخالفة في القناة ${cid}: ${reason}."
+  publication_failed: "فشل نشر الإعلان في القناة ${cid}."
+  rights_lost: "فقد البوت صلاحيات المشرف في القناة ${cid}؛ تم إيقاف القياسات مؤقتًا."
+  rights_restored: "تمت استعادة صلاحيات البوت في القناة ${cid}."
+  errors:
+    forbidden: "أنت لا تدير هذه القناة."

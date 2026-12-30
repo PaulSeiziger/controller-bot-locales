@@ -680,3 +680,22 @@ balance:
   delta_reserved_deals: "riserva operazioni ${amount}"
   delta_reserved_withdrawal: "riserva prelievo ${amount}"
   delta_cooling: "in raffreddamento ${amount}"
+
+ads:
+  button_offers_off: "Disattiva le offerte pubblicitarie"
+  offers_off_done: "Ricezione delle offerte disattivata."
+  offer_proposed: "Nuova offerta pubblicitaria per il tuo canale ${cid}: piano da ${plan} impression, prezzo ${price}. Decidi nel pannello o nella Mini App."
+  offer_digest: "${count} nuove offerte per i tuoi canali:\n${offers}"
+  offer_accepted: "Offerta accettata: canale ${channel_id}, piano da ${plan} impression."
+  offer_revoked: "Offerta ritirata: ${reason}."
+  offer_recalculated: "Offerta aggiornata: ${reason}."
+  deal_reserved: "Accordo riservato: canale ${channel_id}, piano da ${plan} impression."
+  deal_settled: "Accordo saldato: ${counted} impression conteggiate, ${paid} pagati (canale ${cid})."
+  channel_suspended: "Canale ${cid} sospeso fino al ${until}."
+  channel_restored: "Canale ${cid} ripristinato."
+  violation_confirmed: "Violazione confermata sul canale ${cid}: ${reason}."
+  publication_failed: "Pubblicazione dell’annuncio non riuscita sul canale ${cid}."
+  rights_lost: "Il bot ha perso i diritti di amministratore nel canale ${cid}; misurazioni in pausa."
+  rights_restored: "Diritti del bot ripristinati nel canale ${cid}."
+  errors:
+    forbidden: "Non gestisci questo canale."

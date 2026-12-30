@@ -655,3 +655,22 @@ balance:
   delta_reserved_deals: "رزرو معاملات ${amount}"
   delta_reserved_withdrawal: "رزرو برداشت ${amount}"
   delta_cooling: "در حال خنک‌سازی ${amount}"
+
+ads:
+  button_offers_off: "خاموش کردن پیشنهادهای تبلیغاتی"
+  offers_off_done: "دریافت پیشنهادها خاموش شد."
+  offer_proposed: "پیشنهاد تبلیغاتی جدید برای کانال شما ${cid}: طرح ${plan} نمایش، قیمت ${price}. در پنل کاربری یا Mini App تصمیم بگیرید."
+  offer_digest: "${count} پیشنهاد جدید برای کانال‌های شما:\n${offers}"
+  offer_accepted: "پیشنهاد پذیرفته شد: کانال ${channel_id}، طرح ${plan} نمایش."
+  offer_revoked: "پیشنهاد پس گرفته شد: ${reason}."
+  offer_recalculated: "پیشنهاد به‌روزرسانی شد: ${reason}."
+  deal_reserved: "معامله رزرو شد: کانال ${channel_id}، طرح ${plan} نمایش."
+  deal_settled: "معامله تسویه شد: ${counted} نمایش شمارش شد، ${paid} پرداخت شد (کانال ${cid})."
+  channel_suspended: "کانال ${cid} تا ${until} معلق شد."
+  channel_restored: "کانال ${cid} بازیابی شد."
+  violation_confirmed: "تخلف در کانال ${cid} تأیید شد: ${reason}."
+  publication_failed: "انتشار تبلیغ در کانال ${cid} ناموفق بود."
+  rights_lost: "ربات دسترسی مدیر کانال ${cid} را از دست داد؛ اندازه‌گیری‌ها متوقف شد."
+  rights_restored: "دسترسی‌های ربات در کانال ${cid} بازیابی شد."
+  errors:
+    forbidden: "شما این کانال را مدیریت نمی‌کنید."

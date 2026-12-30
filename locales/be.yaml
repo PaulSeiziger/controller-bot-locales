@@ -619,3 +619,22 @@ balance:
   delta_reserved_deals: "рэзерв здзелак ${amount}"
   delta_reserved_withdrawal: "рэзерв на вывад ${amount}"
   delta_cooling: "на ахаладжэнні ${amount}"
+
+ads:
+  button_offers_off: "Выключыць прапановы"
+  offers_off_done: "Атрыманне прапановаў выключана."
+  offer_proposed: "Новая прапанова для вашага канала ${cid}: план ${plan} паказаў, кошт ${price}. Рашэнне — у кабінеце або Mini App."
+  offer_digest: "${count} новых прапановаў для вашых каналаў:\n${offers}"
+  offer_accepted: "Прапанова прынята: канал ${channel_id}, план ${plan} паказаў."
+  offer_revoked: "Прапанова адклікана: ${reason}."
+  offer_recalculated: "Прапанова пералічана: ${reason}."
+  deal_reserved: "Здзелка зарэзервавана: канал ${channel_id}, план ${plan} паказаў."
+  deal_settled: "Здзелка разлічана: залічана ${counted} паказаў, выплачана ${paid} (канал ${cid})."
+  channel_suspended: "Канал ${cid} прыпынены да ${until}."
+  channel_restored: "Канал ${cid} адноўлены."
+  violation_confirmed: "Пацверджана парушэнне ў канале ${cid}: ${reason}."
+  publication_failed: "Збой публікацыі рэкламы ў канале ${cid}."
+  rights_lost: "Бот страціў правы адміна ў канале ${cid}; замеры прыпынены."
+  rights_restored: "Правы бота ў канале ${cid} адноўлены."
+  errors:
+    forbidden: "Вы не кіруеце гэтым каналам."
